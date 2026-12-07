@@ -22,8 +22,7 @@ El proyecto simula un caso real del sector bancario, desde la creación y depura
 - Visualización de datos usando Matplotlib.
 
 ## 🗂️ Estructura del Proyecto
-
-bash
+```bash
 BanacoDigital_2026/
 │
 ├── data/
